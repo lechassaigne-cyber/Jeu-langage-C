@@ -24,4 +24,6 @@ typedef struct {
     int dort;
 } Creature;
 
+void borner(int *valeur);
+
 #endif
