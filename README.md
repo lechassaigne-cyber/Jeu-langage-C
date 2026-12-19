@@ -43,7 +43,7 @@ Structure du jeu :
 | 🍖 Faim | Avec le temps | En mangeant (cuisine) |
 | 😊 Humeur | Avec le temps | Avec les mini-jeux |
 | ⚡ Énergie | Pendant un mini-jeu | En dormant (chambre) |
-| 💰 Argent | / | Avec le temps (petit salaire : **0,5 par minute**) et en gagnant au mini-jeu |
+| 💰 Argent | nourriture | Avec le temps (petit salaire : **0,5 par minute**) et en gagnant au mini-jeu |
  
 ### Évolution
  
